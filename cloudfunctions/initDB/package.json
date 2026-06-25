@@ -1,0 +1,10 @@
+{
+  "name": "initDB",
+  "version": "1.0.0",
+  "description": "初始化数据库",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.9.0",
+    "bcryptjs": "^2.4.3"
+  }
+}

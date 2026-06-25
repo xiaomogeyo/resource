@@ -1,0 +1,37 @@
+{
+  "envId": "resource-station-d0ehyztbf7e3167",
+  "functionRoot": "cloudfunctions",
+  "functions": [
+    {
+      "name": "api",
+      "timeout": 10,
+      "envVariables": {
+        "JWT_SECRET": "resource-station-jwt-secret-2024"
+      },
+      "triggers": [
+        {
+          "name": "apiHttpTrigger",
+          "type": "http",
+          "config": {
+            "path": "/api",
+            "method": "ANY"
+          }
+        }
+      ]
+    },
+    {
+      "name": "initDB",
+      "timeout": 30
+    }
+  ],
+  "hosting": {
+    "ignore": [
+      "node_modules/",
+      ".git/",
+      "cloudfunctions/",
+      "backend/",
+      "docs/",
+      ".superpowers/"
+    ]
+  }
+}
